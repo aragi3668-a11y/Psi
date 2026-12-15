@@ -3,16 +3,6 @@
   <h1>Psi (ψ)</h1>
   <p><strong>A fast, unified Anime, Manhwa, Manga &amp; Manhua streaming and reading platform for Web and Android.</strong></p>
 
-  <p>
-    <a href="./dist/Psi.apk">
-      <img src="https://img.shields.io/badge/Download-Android%20APK-ff7722?style=for-the-badge&logo=android&logoColor=white" alt="Download Android APK" />
-    </a>
-    <img src="https://img.shields.io/badge/Java-17%2B-orange?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 17+" />
-    <img src="https://img.shields.io/badge/Android-8.0%2B%20(API%2026)-3ddc84?style=for-the-badge&logo=android&logoColor=white" alt="Android 8.0+" />
-  </p>
-</div>
-
----
 
 ## Preview
 
